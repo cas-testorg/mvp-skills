@@ -1,0 +1,2 @@
+behavioral-test-coverage
+"Using CoreStory project 733 and the previously extracted Account Balance Retrieval BR-XXX inventory, evaluate behavioral test coverage for the supported CICS account-balance rules. Generate tests only for rules whose expected behavior is sufficiently supported. Keep contradicted or unresolved rules pending and explain what must be resolved before they become normative tests."
